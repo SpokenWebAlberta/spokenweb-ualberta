@@ -44,29 +44,16 @@ bio='(she/her) is an independent settler scholar. She has given talks and worksh
 ### Research Assistants
 
 {% include team_member.html
-src="/img/bio/Natasha DAmours photo.jpg"
-name="Natasha D'Amours"
-bio="(she/her) is an MLIS student at the University of Alberta. She has a Bachelor of Fine Arts in Writing from the University of Victoria, with a minor in Digital and Interactive Media in the Arts. Her past experience has ranged from virtual reality film production to printing and bookbinding, and she is currently working at Bruce Peel Special Collections."
-%}
-
-{% include team_member.html
-src="/img/bio/Xuege-Wudic8.jpeg"
-name="Xuege Wu"
-bio="(she/her) is an MA student in the Department of English and Film Studies at the University of Alberta. She conducts research in the field of early modern theatre and women’s writing. Previously, Xuege participated in two nationally funded projects focusing on British theatre. She also presented her work, which examines the influence of antiquity in Early Modern English women’s translations, at the Sixteenth Century Society's Annual Conference. As a Graduate Research Assistant, Xuege is tasked with creating metadata and indexes for the Aviary repository."
-%}
-
-{% include team_member.html
 src="/img/bio/Sarah-dic08.jpg"
 name="Sarah Freeman"
 bio="(she/her) is an undergraduate student at the University of Alberta. She is studying English with a minor in Computing Science. Some of her interests include humanities computing, time-based media, and literary sound studies. She is excited to be joining the SpokenWeb team as a Research Assistant."
 %}
 
 {% include team_member.html
-src="/img/bio/IMG_4361.jpeg"
-name="Alyssa Laboucan"
-bio="is a master’s student in English and Film Studies at the University of Alberta. She holds a Bachelor of Arts in English from Kwantlen Polytechnic University. Previously, she worked as an archival research assistant with Dr. Jennifer Hardwick on a project with the Indigenous burlesque group Virago Nation. Alyssa’s research interests include Indigenous and Black literature, children’s and young adult literature, and Victorian Gothic fiction."
+src="/img/bio/Pointer.jpeg"
+name="Jaden Pointer"
+bio="is an English M.A. student at the University of Alberta and a Research Assistant with the SpokenWeb team. They are pursuing a thesis on contemporary horror and menopausal women. Other areas of study include analogue horror, audio horror, feminist theory, censorship, and audience theory."
 %}
-
 
 ### Technical Web Support
 
@@ -84,12 +71,14 @@ bio="(he/him) He is a freelance software developer with an MA in Digital Humanit
     <p class="former-student">Nicholas Beauchesne</p>
     <p class="former-student">Madeleine Beaulieu</p>
     <p class="former-student">Emma Cullen</p>
+    <p class="former-student">Natasha D'Amours</p>
     <p class="former-student">Valerie Dionne</p>
     <p class="former-student">Caitlyn Dube</p>
     <p class="former-student">Lee Hannigan</p>
     <p class="former-student">Ayushi Khemka</p>
     <p class="former-student">Ariel Kroon</p>
     <p class="former-student">Bennett Kuwan Tchoh</p>
+    <p class="former-student">Alyssa Laboucan</p>
     <p class="former-student">Michael MacKenzie</p>
     <p class="former-student">Jennifer McDevitt</p>
     <p class="former-student">Zachary Morrison</p>
@@ -99,4 +88,5 @@ bio="(he/him) He is a freelance software developer with an MA in Digital Humanit
     <p class="former-student">Maia Trotter</p>
     <p class="former-student">Alejandro Ventimilla Sanchez</p>
     <p class="former-student">Mara Vranjkovic</p>
+    <p class="former-student">Xuege Wu</p>
 </div>
