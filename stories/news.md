@@ -5,6 +5,36 @@ title: SpokenWeb UAlberta in the News
 description: 'interviews.'
 ---
 
+## **"Listening Parties!"**
+
+> The UAlberta SpokenWeb team continues to hold monthly listening parties featuring its vast archive of historic 
+> vinyl. The parties give our guests a chance to come together and enjoy unusual listening experiences in a relaxed atmosphere. 
+> In this article, Research Assistant Xuege Wu captures the spirit of these gatherings.
+	
+> The short Listening Party [article](https://docs.google.com/document/d/1cYKPL9UVnibBhy0cjRzfJXmkhmwp41GpvqVNyPqftH0/edit?usp=sharing) 
+> and accompanying [images](https://drive.google.com/drive/folders/1WSGXoU3titoii8r5WKcvKOF5sa6B1cDQ?usp=drive_link) are in the shared drive.
+
+
+## **"CKUA on CBC!"**
+
+> On June 15, 2026 Mike O’Driscoll visited CBC Radio to talk about our new project in partnership with CKUA Radio 
+> called “Radio/Archive.” 
+
+[Link to CBC Recording.](https://www.cbc.ca/listen/live-radio/1-17-edmonton-am/clip/16220801-preserving-past-digitizing-ckuas-literary-radio-archives)
+
+
+
+
+
+## **"Sarah's IASA Feature"**
+
+On October 3, 2026 the International Association of Sound and Audiovisual Archives shone a spotlight on the work of 
+Research Assistant Sarah Freeman in the CKUA Archives. Sarah has been working to digitize and document literary sound recordings as a key role in a Radio/Archive project. 
+
+[Link to PDF of IASA Feature Story.](https://drive.google.com/file/d/16wM_QpoZX3AAfbod4rXb4_MWu5RabbHM/view?usp=sharing)
+
+
+
 ## **"SpokenWeb UAlberta revives Edmonton’s literary soundscapes"**
 
 Student-led project brings the city’s poetic past to life through immersive storytelling
