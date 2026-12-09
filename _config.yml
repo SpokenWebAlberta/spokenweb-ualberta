@@ -105,6 +105,8 @@ menu:
         link: '/team/'
       - label: 'Background'
         link: '/about/'
+      - label: 'Radio/Archive'
+        link: '/radio'
       - label: 'Collection'
         link: '/collection/'
       - label: 'Search'
@@ -115,6 +117,7 @@ menu:
         link: '/featured_events'
       - label: "Archive"
         link: '/events/'
+
   - label: 'Featured Exhibits'
     sub:
       - label: SpokenWeb UAlberta in 360
@@ -129,6 +132,8 @@ menu:
         link: '/exhibits/poet_and_critic/'
       - label: 'Poet and Critic part 2'
         link: '/exhibits/poet_and_critics_2/'
+      - label: 'Radio/Archive Exhibition'
+        link: '/exhibits/radio_archive_exhibition/'
 
   - label: 'Media Stories'
     sub:
