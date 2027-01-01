@@ -134,6 +134,8 @@ menu:
         link: '/exhibits/poet_and_critics_2/'
       - label: 'Radio/Archive Exhibition'
         link: '/exhibits/radio_archive_exhibition/'
+      - label: 'M. J. Weigel''s "mud map"'
+        link: '/exhibits/mud_map/'
 
   - label: 'Media Stories'
     sub:
